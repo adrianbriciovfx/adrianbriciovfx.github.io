@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2NmxPiodUMjfVfIGZl0odUjsnFbg68uTxyyLD66i85k='; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adrián Bricio — Houdini FX Artist</title>
+<meta name="description" content="Portfolio of Adrián Bricio, Houdini FX artist: showreel and seven selected projects covering particles, FLIP fluids, Vellum, rigid-body destruction, heightfield environments and ocean lighting, with technical notes and breakdowns where available.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Adrián Bricio">
+<meta name="theme-color" content="#050506">
+<meta name="color-scheme" content="dark">
+<link rel="expect" href="#main" blocking="render">
+<link rel="canonical" href="https://adrianbriciovfx.github.io/">
+<meta property="og:url" content="https://adrianbriciovfx.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Adrián Bricio">
+<meta property="og:title" content="Adrián Bricio — Houdini FX Artist">
+<meta property="og:description" content="Portfolio of Adrián Bricio, Houdini FX artist: showreel and seven selected projects covering particles, FLIP fluids, Vellum, rigid-body destruction, heightfield environments and ocean lighting, with technical notes and breakdowns where available.">
+<meta property="og:image" content="https://adrianbriciovfx.github.io/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A magenta ring of particles glowing in a dark alien landscape, from the Portal project">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adrián Bricio — Houdini FX Artist">
+<meta name="twitter:description" content="Portfolio of Adrián Bricio, Houdini FX artist: showreel and seven selected projects covering particles, FLIP fluids, Vellum, rigid-body destruction, heightfield environments and ocean lighting, with technical notes and breakdowns where available.">
+<meta name="twitter:image" content="https://adrianbriciovfx.github.io/assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.className+=' js';addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.skipTransition();return}var s=sessionStorage.getItem('vt-slug');if(!s)return;var r=document.querySelector('.row[data-slug="'+s+'"]'),t=r&&r.querySelector('.thumb');if(t&&t.offsetParent!==null){t.style.viewTransitionName='project-hero';var c=function(){t.style.viewTransitionName=''};v.finished.then(c,c)}}catch(x){}});</script>
+<link rel="stylesheet" href="assets/css/main.css?v=f2c1d2d5">
+<link rel="preload" as="image" href="media/hero/poster-1600.webp" imagesrcset="media/hero/poster-800.webp 800w, media/hero/poster-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Adrián Bricio", "jobTitle": "Houdini FX Artist", "email": "mailto:adrian.bricio.vfx@gmail.com", "sameAs": ["https://www.linkedin.com/in/adrian-bricio", "https://www.instagram.com/adribri.vfx/"], "url": "https://adrianbriciovfx.github.io"}</script>
+<script src="assets/js/main.js?v=bc0adf3e" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Adrián Bricio, home">Adrián Bricio <small>Houdini FX Artist</small></a>
+    <nav class="menu" id="menu" aria-label="Primary">
+      <a href="#reel">Reel</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media" aria-hidden="true">
+    <img src="media/hero/poster-1600.webp" srcset="media/hero/poster-800.webp 800w, media/hero/poster-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
+    <video controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback data-src="media/hero/hero.mp4" data-src-sm="media/hero/hero-sm.mp4" muted loop playsinline preload="none" tabindex="-1"></video>
+  </div>
+  <div class="wrap hero-inner">
+    <p class="kicker mono">Houdini FX Artist</p>
+    <h1><span class="sr-only">Adrián Bricio — Houdini FX Artist</span><span aria-hidden="true"><span class="line"><span>Adrián</span></span><span class="line"><span>Bricio</span></span></span></h1>
+    <div class="hero-foot">
+      <div>
+        <p>Simulation-driven effects: particles, fluids, cloth and destruction.</p>
+        <p class="mono hero-meta">Showreel 1:17 · 7 selected projects</p>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#reel"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg> Watch the reel <span class="mono" style="color:inherit;opacity:.6">1:17</span></a>
+        <a class="btn" href="#work">View projects</a>
+      </div>
+    </div>
+  </div>
+  <span class="scroll-cue mono" aria-hidden="true">Scroll</span>
+</section>
+
+<section class="section" id="reel" aria-labelledby="reel-h">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="reel-h">Show<em>reel</em></h2>
+      <p>Seven selected projects, from particles and fluids to cloth and destruction.</p>
+    </div>
+    <div class="reel-wrap" data-reveal>
+      <div class="player" data-player data-fps="24" data-label="Showreel" data-badge="Showreel · 1:17" data-tools="quality" data-sources='{"hd": "media/reel/reel-1080.mp4", "sd": "media/reel/reel-720.mp4"}' data-audio="1">
+  <video controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback preload="none" playsinline controls poster="media/reel/poster-1600.webp" src="media/reel/reel-1080.mp4" width="1920" height="1080">
+    Your browser cannot play this video.
+  </video>
+</div>
+    </div>
+    <div class="player-note" data-reveal>
+      <p class="mono">1:17 · 1920×1080 · 24 fps · with sound · Space to play, F for fullscreen, M to mute</p>
+      <p>Music: &#x27;Nightfall&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au (edited: trimmed, with fades and level changes)</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="work-h">Selected <em>work</em></h2>
+      <p>Seven selected projects, each with its final render and technical notes. Breakdowns are included where available.</p>
+    </div>
+    <div class="work-list">
+    <a class="row" href="projects/portal/" data-slug="portal" data-peek="media/portal/still-01-800.webp" data-reveal style="--d:0.05s">
+      <img class="thumb" src="media/portal/still-01-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">01</span>
+      <h3>Portal</h3>
+      <span class="tags">POPs<br>Bullet RBD<br>Sparse Pyro</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    <a class="row" href="projects/boat-wake/" data-slug="boat-wake" data-peek="media/boat-wake/still-01-800.webp" data-reveal style="--d:0.10s">
+      <img class="thumb" src="media/boat-wake/still-01-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">02</span>
+      <h3>Boat Wake</h3>
+      <span class="tags">FLIP<br>Whitewater<br>Karma</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    <a class="row" href="projects/chocolate-coating/" data-slug="chocolate-coating" data-peek="media/chocolate-coating/still-02-800.webp" data-reveal style="--d:0.15s">
+      <img class="thumb" src="media/chocolate-coating/still-02-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">03</span>
+      <h3>Chocolate Coating</h3>
+      <span class="tags">Viscous FLIP<br>Meshing</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    <a class="row" href="projects/membrane/" data-slug="membrane" data-peek="media/membrane/still-01-800.webp" data-reveal style="--d:0.00s">
+      <img class="thumb" src="media/membrane/still-01-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">04</span>
+      <h3>Membrane</h3>
+      <span class="tags">Vellum<br>Karma XPU<br>MaterialX</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    <a class="row" href="projects/building-collapse/" data-slug="building-collapse" data-peek="media/building-collapse/still-01-800.webp" data-reveal style="--d:0.05s">
+      <img class="thumb" src="media/building-collapse/still-01-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">05</span>
+      <h3>Building Collapse</h3>
+      <span class="tags">Bullet RBD<br>SOP Solver<br>VEX</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    <a class="row" href="projects/mountain/" data-slug="mountain" data-peek="media/mountain/still-02-800.webp" data-reveal style="--d:0.10s">
+      <img class="thumb" src="media/mountain/still-02-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">06</span>
+      <h3>Mountain Environment</h3>
+      <span class="tags">Heightfields<br>Karma</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    <a class="row" href="projects/ocean-sunset/" data-slug="ocean-sunset" data-peek="media/ocean-sunset/still-01-800.webp" data-reveal style="--d:0.15s">
+      <img class="thumb" src="media/ocean-sunset/still-01-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+      <span class="idx">07</span>
+      <h3>Ocean at Sunset</h3>
+      <span class="tags">Ocean waves<br>Wave instancing<br>Mantra</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18L18 6M8 6h10v10"/></svg>
+    </a>
+    </div>
+  </div>
+  <div class="peek" aria-hidden="true"></div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="section-head" data-reveal><h2 id="about-h">About <em>me</em></h2></div>
+    <div class="about-grid">
+      <div data-reveal>
+        <p class="about-lead">I am a Houdini FX artist focused on simulation-driven effects: particle systems, FLIP fluids, Vellum cloth, rigid-body destruction and heightfield environments.</p>
+        <p>This portfolio presents seven selected projects. Each has its final render and technical notes, with a breakdown of how the image is built where one is available.</p><p>Background in Multimedia Engineering.</p>
+      </div>
+      <dl class="skills" data-reveal style="--d:.1s"><div><dt>Simulation</dt><dd><span>POPs</span><span>FLIP and whitewater</span><span>Vellum</span><span>Bullet RBD</span><span>Sparse Pyro</span><span>Heightfields</span></dd></div><div><dt>Scripting</dt><dd><span>VEX</span><span>HScript expressions</span><span>SOP Solvers</span></dd></div><div><dt>Look and render</dt><dd><span>Solaris</span><span>Karma and Karma XPU</span><span>MaterialX</span><span>Mantra</span><span>Copernicus</span></dd></div><div><dt>Editing</dt><dd><span>DaVinci Resolve</span></dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="section-head" data-reveal><h2 id="contact-h">Let's <em>talk</em></h2><p>Open to conversations about FX roles and collaborations.</p></div>
+    <a class="contact-big" href="mailto:adrian.bricio.vfx@gmail.com" data-reveal>adrian.bricio.vfx@gmail.com</a>
+    <div class="contact-list" data-reveal>
+      <a href="https://www.linkedin.com/in/adrian-bricio" rel="me noopener"><span class="mono">LinkedIn</span><span>linkedin.com/in/adrian-bricio</span></a>
+      <a href="https://www.instagram.com/adribri.vfx/" rel="me noopener"><span class="mono">Instagram</span><span>@adribri.vfx</span></a>
+      
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p>Music: &#x27;Nightfall&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au (edited: trimmed, with fades and level changes) (<a href="https://www.scottbuckley.com.au/" rel="noopener">scottbuckley.com.au</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>)</p>
+    <p>&copy; Adrián Bricio · <a href="mailto:adrian.bricio.vfx@gmail.com">adrian.bricio.vfx@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

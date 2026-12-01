@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /*.mp4$
+Allow: /
+Sitemap: https://adrianbriciovfx.github.io/sitemap.xml
