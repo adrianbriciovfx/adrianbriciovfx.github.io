@@ -328,3 +328,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   @view-transition { navigation: none; }
 }
 @media print { .nav, .player, .peek, .lb { display: none; } body { background: #fff; color: #000; } }
+
+/* inline styles moved here so the Content-Security-Policy can stay strict (style-src 'self') */
+[data-d=".1"] { --d: .1s; }
+[data-d="0.00"] { --d: 0.00s; }
+[data-d="0.05"] { --d: 0.05s; }
+[data-d="0.10"] { --d: 0.10s; }
+[data-d="0.15"] { --d: 0.15s; }
+.btn .hero-time { color: inherit; opacity: .6; }
